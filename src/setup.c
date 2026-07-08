@@ -13,7 +13,7 @@
 #include <time.h>
 #include "../include/game.h"
 
-void toggle_cell_pixel(game_state_t *state, int px, int py)
+void kane_pixel(game_state_t *state, int px, int py)
 {
     int cx = px / CELL_SIZE;
     int cy = py / CELL_SIZE;

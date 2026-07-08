@@ -5,19 +5,6 @@
 ** game_of_life
 */
 
-/*
- * Jeu de la Vie (Conway's Game of Life) — CSFML
- *------------------------------------------------
- * Commandes :
- *   ESPACE       : pause / reprise
- *   Clic gauche  : inverse l'état de la cellule (vivante <-> morte)
- *   C            : efface la grille
- *   R            : remplit la grille aléatoirement
- *   Échap        : quitter
- *
- * Compilation : voir Makefile
- */
-
 #include <SFML/Graphics.h>
 #include <SFML/Window.h>
 #include <SFML/System.h>
@@ -42,7 +29,7 @@ void handle_event(game_state_t *state, sfRenderWindow *window, sfEvent event)
     }
     if (event.type == sfEvtMouseButtonPressed) {
         if (event.mouseButton.button == sfMouseLeft)
-            toggle_cell_pixel(state, event.mouseButton.x, event.mouseButton.y);
+            kane_pixel(state, event.mouseButton.x, event.mouseButton.y);
     }
     if (event.type == sfEvtMouseButtonReleased)
         state->isDragging = sfFalse;
