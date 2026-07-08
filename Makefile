@@ -5,7 +5,7 @@
 ## Compile the gameoflife project
 ##
  
-NAME    =   geudeuxlavy
+NAME    =   GameOfLife
 
 SRC = 	src/game_of_life.c	\
 		src/map_modif.c	\
