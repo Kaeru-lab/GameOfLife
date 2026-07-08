@@ -33,7 +33,7 @@ static const int NEIGHBOR_OFFSETS[8][2] = {
 
 int hello_neighbors(cell_t grid[GRID_HEIGHT][GRID_WIDTH], int x, int y);
 cell_t next_cell_state(cell_t alive, int neighbors);
-void kena_pixel(game_state_t *state, int px, int py);
+void kane_pixel(game_state_t *state, int px, int py);
 void setup_sfml(sfRenderWindow **window, sfRectangleShape **shape,
     sfClock **clock);
 void update_grid(game_state_t *state);
